@@ -100,6 +100,8 @@ section.block{padding:84px 0;border-top:1px solid var(--line)}
 /* listas con precio */
 .rows{border-top:1px solid var(--line)}
 .row{border-bottom:1px solid var(--line)}
+.row > a.head{text-decoration:none;color:inherit;cursor:pointer}
+.row > a.head:hover .rname{color:var(--gold)}
 .row > .head,.row > summary{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:26px 0;cursor:default;list-style:none}
 .row > summary{cursor:pointer}
 .row > summary::-webkit-details-marker{display:none}
@@ -251,8 +253,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="band"><div class="wrap">
     <ul class="facts">
       <li><strong>60</strong><span class="es">hectáreas</span><span class="en">hectares</span></li>
-      <li><strong>2</strong><span class="es">canchas de polo</span><span class="en">polo fields</span></li>
-      <li><strong class="es">Docenas</strong><strong class="en">Dozens</strong><span class="es">de caballos</span><span class="en">of horses</span></li>
+      <li><strong>1</strong><span class="es">cancha de polo</span><span class="en">polo field</span></li>
+      <li><strong>1</strong><span class="es">cancha de taqueo</span><span class="en">practice field</span></li>
       <li><strong>45'</strong><span class="es">de Buenos Aires</span><span class="en">from Buenos Aires</span></li>
     </ul>
 </div></div>
@@ -276,8 +278,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
     <div>
       <div class="rows">
-        <div class="row"><div class="head"><span class="rname"><span class="es">Clase individual</span><span class="en">Private lesson</span></span><span class="rprice" data-price="class-individual" data-unit-es="por clase" data-unit-en="per lesson"></span></div></div>
-        <div class="row"><div class="head"><span class="rname"><span class="es">Paquetes de clases</span><span class="en">Lesson packages</span></span><span class="rprice" data-price="class-pack" data-unit-es="por paquete" data-unit-en="per package"></span></div></div>
+        <div class="row"><a class="head wa" data-es="Hola! Quiero consultar por una clase individual de polo." data-en="Hi! I'd like to ask about a private polo lesson." href="#"><span class="rname"><span class="es">Clase individual</span><span class="en">Private lesson</span></span><span class="rprice" data-price="class-individual" data-unit-es="por clase" data-unit-en="per lesson"></span></a></div>
+        <div class="row"><a class="head wa" data-es="Hola! Quiero consultar por los paquetes de clases de polo." data-en="Hi! I'd like to ask about the polo lesson packages." href="#"><span class="rname"><span class="es">Paquetes de clases</span><span class="en">Lesson packages</span></span><span class="rprice" data-price="class-pack" data-unit-es="por paquete" data-unit-en="per package"></span></a></div>
       </div>
       <p class="note"><span class="es">Las clases duran entre una hora y una hora y media, con un instructor que te guía todo el tiempo. El equipo te lo damos nosotros.</span><span class="en">Lessons last between one hour and one and a half hours, with an instructor guiding you the whole time. We provide the equipment.</span></p>
       <p class="note"><span class="es">Primero conocés al caballo y lo preparás, después equitación básica y, cuando te sentís seguro, agarrás el taco y aprendés a pegarle a la bocha.</span><span class="en">First you get to know the horse and prepare it, then basic riding and, when you feel confident, you pick up the mallet and learn to hit the ball.</span></p>
